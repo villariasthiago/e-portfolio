@@ -40,6 +40,7 @@ Mi portfolio digital con los recursos educativos que fui creando en la cátedra 
 | 🦖 | **Museo Virtual de Paleontología**: fósiles en 3D |
 | 🧠 | **Brain Challenge 3D**: memoria, Rubik y Ta-Te-Ti |
 | 🎬 | **Malvinas: historia de un reclamo**: video |
+| 🐧 | **Linux en video · IA generativa**: video, informe y presentación |
 | 💧 | **SiDeReA**: simulador de reutilización de agua |
 | ⭕ | **Ta-Te-Ti 3D online**: para jugar entre dos dispositivos |
 | 🎲 | **La Carrera de la Vida**: juego de mesa para el navegador |
